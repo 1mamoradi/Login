@@ -8,7 +8,7 @@
   "main": "index.js",
   "scripts": {
     "test": "npx live-server",
-    "tailwind": "npx @tailwindcss/cli -i ./style3.css -o ./output.css --watch"
+    "tailwind": "npx @tailwindcss/cli -i ./style.css -o ./output.css --watch"
   },
   "dependencies": {
     "@tailwindcss/cli": "^4.1.17",
